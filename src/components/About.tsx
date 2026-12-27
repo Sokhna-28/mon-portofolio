@@ -7,38 +7,38 @@ import { CalendarSync, LetterText, Paintbrush } from "lucide-react";
 const aboutSections =[
     {
         id: 1,
-        title: "Développeur Frontend",
+        title: "Développeuse Frontend",
         description: "Je conçois des interfaces web réactives et intuitives avec React, JavaScript et CSS, en veillant à la fois à la performance et à l'expérience utilisateur.",
         icon: <LetterText className="text-accent scale-150" />,
     },
     {
         id: 2,
-        title: "Développeur Backend",
-        description: "Je maîtrise les fondamentaux du développement backend ,gestion des données,logique métier et création d'API pour construire des applications complètes et fonctionnelles.",
+        title: "Développeuse Backend",
+        description: "Je maîtrise les fondamentaux du développement backend : gestion des données, logique métier et création d'API pour construire des applications complètes et fonctionnelles.",
         icon: <CalendarSync className="text-accent scale-150" />,
     },
     {
         id: 3,
-        title: "Passionné par l'UI/UX",
-        description: "Je porte une attention particulière au design des interfaces : chaque écran doit être à la fois esthétique, clair et facile à utiliser",
+        title: "Passionnée par l'UI/UX",
+        description: "Je porte une attention particulière au design des interfaces : chaque écran doit être à la fois esthétique, clair et facile à utiliser.",
         icon: <Paintbrush className="text-accent scale-150" />,
     },
 ]
 const About = () => {
   return (
     <div className="bg-base-300 p-10 mb-10 md:mb-32" id="About">
-         <Title title="A propos"/>
+         <Title title="À propos"/>
          <div className="md:h-screen flex justify-center items-center">
             <div className="hidden md:block">
-                <img src={img} alt="Photo" className="w-96 object-cover
-                rounded-xl" 
+                <img src={img} alt="Sokhna Mbene GAYE" className="w-96 object-cover
+                rounded-xl"
       />
             </div>
             <div className="md:ml-4 space-y-4">
-                { 
+                {
                     aboutSections.map((section) => (
                         <div key={section.id}
-                        className="flex flex-col md:flex-row items-center 
+                        className="flex flex-col md:flex-row items-center
                         bg-base-100 p-5 rounded-xl md:w-96 shadow-xl">
 
                             <div className="mb-2 md:mb-0">
@@ -52,12 +52,12 @@ const About = () => {
                                     {section.description}
                                 </p>
                             </div>
-                            
+
                         </div>
                     ))
                 }
 
-                 
+
              </div>
 
          </div>
